@@ -10,35 +10,17 @@ layout: default
     </div>
 
     <nav class="bubble" aria-label="Explore AI, Health, and Nonprofit">
-      <div class="bubble-controls">
-        <div class="bubble-links">
-          {% for item in site.navigation %}
-          <a class="bubble-link" href="{{ item.url | relative_url }}">
-            <span class="bubble-dot" aria-hidden="true"></span>
-            <span>{{ item.label }}</span>
-          </a>
-          {% endfor %}
-        </div>
-        <button class="bubble-motion" id="bubble-motion" type="button" hidden>Pause animation</button>
+      <div class="bubble-links">
+        {% for item in site.navigation %}
+        <a class="bubble-link" href="{{ item.url | relative_url }}">
+          <span class="bubble-dot" aria-hidden="true"></span>
+          <span>{{ item.label }}</span>
+        </a>
+        {% endfor %}
       </div>
     </nav>
   </div>
 </section>
-
-<script>
-  (() => {
-    const button = document.getElementById('bubble-motion');
-    const bubble = button.closest('.bubble');
-    bubble.dataset.motion = 'playing';
-    button.hidden = false;
-
-    button.addEventListener('click', () => {
-      const wasPlaying = bubble.dataset.motion === 'playing';
-      bubble.dataset.motion = wasPlaying ? 'paused' : 'playing';
-      button.textContent = wasPlaying ? 'Play animation' : 'Pause animation';
-    });
-  })();
-</script>
 
 <section class="shell home-summary" aria-labelledby="work-heading">
   <h2 id="work-heading">What I work on</h2>

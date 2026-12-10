@@ -147,12 +147,6 @@ h1, h2, h3, p { margin-top: 0; }
   clip-path: polygon(27% 0, 100% 18%, 66% 86%, 0 100%);
 }
 
-.bubble-controls {
-  display: grid;
-  justify-items: center;
-  width: 100%;
-}
-
 .bubble-links {
   position: relative;
   isolation: isolate;
@@ -195,13 +189,11 @@ h1, h2, h3, p { margin-top: 0; }
   aspect-ratio: 1;
   border-radius: 50%;
   background: var(--paper);
-  animation: typing-dot 1.1s ease-in-out 4;
+  animation: typing-dot 1.1s ease-in-out infinite;
 }
 
 .bubble-link:nth-child(2) .bubble-dot { animation-delay: 120ms; }
 .bubble-link:last-child .bubble-dot { animation-delay: 240ms; }
-.bubble[data-motion] .bubble-dot { animation-iteration-count: infinite; }
-.bubble[data-motion="paused"] .bubble-dot { animation-play-state: paused; }
 
 @keyframes typing-dot {
   0%, 60%, 100% { transform: translateY(0); opacity: 0.72; }
@@ -210,24 +202,6 @@ h1, h2, h3, p { margin-top: 0; }
 
 .bubble-link:hover, .bubble-link:focus-visible { text-decoration: underline; }
 .bubble-link:hover .bubble-dot, .bubble-link:focus-visible .bubble-dot { background: var(--mist); }
-
-.bubble-motion {
-  min-height: 2.75rem;
-  padding: 0.3rem 0.6rem;
-  border: 0;
-  background: transparent;
-  color: inherit;
-  font: 0.9rem var(--body-font);
-  text-decoration: underline;
-  text-underline-offset: 0.23em;
-  cursor: pointer;
-}
-
-.bubble-motion:focus-visible {
-  outline: 3px solid currentColor;
-  outline-offset: 2px;
-  border-radius: 0.2rem;
-}
 
 .home-summary, .article { padding-block: clamp(2.6rem, 6vw, 4.75rem); }
 .home-summary h2, .affiliations h2, .prose h2 { margin-bottom: 1.2rem; font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
@@ -336,5 +310,4 @@ h1, h2, h3, p { margin-top: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   .bubble-dot { animation: none; }
-  .bubble-motion { display: none; }
 }
