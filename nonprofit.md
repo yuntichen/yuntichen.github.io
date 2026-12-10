@@ -12,18 +12,13 @@ description: Digital literacy and arts grant leadership with Tzu Chi USA, and vo
   </a>
 </h2>
 
-I volunteered with Tzu Chi USA as a commissioner and served as grant project manager for both **Digital Equality** and **Activate Boston**.
+### Expanding digital literacy and bringing public art to Boston
 
-### Digital literacy · Digital Equality
+As a volunteer commissioner with Tzu Chi USA, I served as grant project manager for two initiatives in Boston: **Digital Equality** and **Activating Boston**.
 
-I managed two rounds of the digital literacy grant and expanded the program by adding **five or more partnerships with senior homes**.
+**Digital Equality.** I managed two rounds of a digital literacy grant for older adults, coordinating volunteers, teachers, teaching assistants, and the finance team. I expanded the program by adding **five or more partnerships with senior homes**, helping us reach more older adults through organizations already serving them. I also worked with local nonprofits, including the [Immigrant Family Services Institute (IFSI)](https://www.ifsi-usa.org/) and the [Asian Task Force Against Domestic Violence (ATASK)](https://www.atask.org/).
 
-### Activate Boston
-
-I coordinated artists, partnerships, and community outreach for Activate Boston. I expanded the project’s partnerships to include the **New England Aquarium** and **MIT**.
-
-- [Renewal & Transformation](https://tzuchi-boston.vercel.app/art/renewal-transformation)
-- [Web of Coexistence](https://tzuchi-boston.vercel.app/art/web-of-coexistence)
+**Activating Boston.** I coordinated artists, volunteers, and the City of Boston, led community outreach, and expanded partnerships to include the **New England Aquarium** and **MIT**. For *Web of Coexistence*, the partners helped collect discarded plastic bottles that an artist turned into a sea turtle sculpture. I also coordinated the opening event with partners, performers, and city representatives. **More than 100 people attended.** [Web of Coexistence](https://tzuchi-boston.vercel.app/art/web-of-coexistence) · [Renewal & Transformation](https://tzuchi-boston.vercel.app/art/renewal-transformation)
 
 ### Community websites
 
