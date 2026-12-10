@@ -6,7 +6,9 @@
   --cream: #fbf9ca;
   --ink: color-mix(in srgb, var(--sage) 26%, black);
   --muted: color-mix(in srgb, var(--ink) 78%, var(--sage));
-  --paper: color-mix(in srgb, var(--cream) 51%, white);
+  --paper: color-mix(in srgb, var(--cream) 24%, white);
+  --hero-green: color-mix(in srgb, var(--soft-sage) 52%, var(--lemon));
+  --bubble-yellow: color-mix(in srgb, var(--lemon) 70%, var(--cream));
   --body-font: "Avenir Next", Avenir, system-ui, sans-serif;
   --display-font: Georgia, "Times New Roman", serif;
 }
@@ -47,7 +49,7 @@ a:focus-visible {
 
 .shell { width: min(72rem, calc(100% - 4rem)); margin-inline: auto; }
 
-.site-header { background: var(--ink); color: var(--cream); }
+.site-header { background: var(--paper); color: var(--ink); }
 
 .header-inner, .footer-inner {
   display: flex;
@@ -73,7 +75,7 @@ a:focus-visible {
 
 .site-nav a:hover, .site-nav [aria-current="page"] { text-decoration: underline; }
 
-.hero, .topic-header { background: var(--soft-sage); color: var(--ink); }
+.hero, .topic-header { background: var(--hero-green); color: var(--ink); }
 
 .hero-inner {
   display: grid;
@@ -127,7 +129,7 @@ h1, h2, h3, p { margin-top: 0; }
   content: "";
   position: absolute;
   z-index: -1;
-  background: var(--lemon);
+  background: var(--bubble-yellow);
   border: 3px solid var(--ink);
 }
 
