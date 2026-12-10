@@ -1,13 +1,12 @@
 :root {
   color-scheme: light;
-  --navy: #123458;
-  --teal: #4e8d9c;
-  --mint: #85c79a;
-  --lemon: #edf7bd;
-  --navy-deep: color-mix(in srgb, var(--navy) 81%, black);
-  --muted: color-mix(in srgb, var(--navy) 75%, var(--teal));
-  --paper: color-mix(in srgb, var(--lemon) 24%, white);
-  --footer: color-mix(in srgb, var(--mint) 25%, var(--paper));
+  --sage: #7b9268;
+  --soft-sage: #9cb687;
+  --lemon: #f2f098;
+  --cream: #fbf9ca;
+  --ink: color-mix(in srgb, var(--sage) 26%, black);
+  --muted: color-mix(in srgb, var(--ink) 78%, var(--sage));
+  --paper: color-mix(in srgb, var(--cream) 51%, white);
   --body-font: "Avenir Next", Avenir, system-ui, sans-serif;
   --display-font: Georgia, "Times New Roman", serif;
 }
@@ -20,7 +19,7 @@ body {
   display: flex;
   flex-direction: column;
   background: var(--paper);
-  color: var(--navy);
+  color: var(--ink);
   font: 1rem/1.6 var(--body-font);
 }
 
@@ -48,7 +47,7 @@ a:focus-visible {
 
 .shell { width: min(72rem, calc(100% - 4rem)); margin-inline: auto; }
 
-.site-header { background: var(--navy-deep); color: var(--paper); }
+.site-header { background: var(--ink); color: var(--cream); }
 
 .header-inner, .footer-inner {
   display: flex;
@@ -74,7 +73,7 @@ a:focus-visible {
 
 .site-nav a:hover, .site-nav [aria-current="page"] { text-decoration: underline; }
 
-.hero, .topic-header { background: var(--navy); color: var(--paper); }
+.hero, .topic-header { background: var(--soft-sage); color: var(--ink); }
 
 .hero-inner {
   display: grid;
@@ -87,7 +86,7 @@ a:focus-visible {
 
 .hero-name {
   margin: 0 0 1rem;
-  color: var(--mint);
+  color: var(--muted);
   font-size: 0.94rem;
   font-weight: 700;
   letter-spacing: 0.09em;
@@ -103,13 +102,13 @@ h1, h2, h3, p { margin-top: 0; }
   letter-spacing: -0.065em;
 }
 
-.hero h1 span { color: var(--lemon); }
+.hero h1 span { color: var(--muted); }
 
 .hero-intro, .topic-header p {
   max-width: 37ch;
   margin-bottom: 0;
   font-size: clamp(1.05rem, 2vw, 1.27rem);
-  color: var(--lemon);
+  color: var(--ink);
 }
 
 .bubble {
@@ -121,21 +120,21 @@ h1, h2, h3, p { margin-top: 0; }
   display: grid;
   place-items: center;
   margin-block: 0 1.35rem;
-  color: var(--navy-deep);
+  color: var(--ink);
 }
 
 .bubble::before, .bubble::after {
   content: "";
   position: absolute;
   z-index: -1;
-  background: var(--mint);
-  border: 3px solid var(--navy-deep);
+  background: var(--lemon);
+  border: 3px solid var(--ink);
 }
 
 .bubble::before {
   inset: 0;
   border-radius: 48% 51% 45% 49% / 52% 48% 52% 49%;
-  box-shadow: 0.85rem 0.9rem 0 var(--teal);
+  box-shadow: 0.85rem 0.9rem 0 var(--sage);
   transform: rotate(-5deg);
 }
 
@@ -171,16 +170,16 @@ h1, h2, h3, p { margin-top: 0; }
   display: block;
   width: clamp(2.65rem, 5.1vw, 3.55rem);
   aspect-ratio: 1;
-  border: 2px solid var(--navy-deep);
+  border: 2px solid var(--ink);
   border-radius: 50%;
-  background: var(--navy);
+  background: var(--ink);
   transition: transform 160ms ease, background-color 160ms ease;
 }
 
 .bubble-link:hover, .bubble-link:focus-visible { text-decoration: underline; }
 .bubble-link:hover .bubble-dot, .bubble-link:focus-visible .bubble-dot {
   transform: translateY(-0.25rem);
-  background: var(--lemon);
+  background: var(--soft-sage);
 }
 
 .home-summary, .article { padding-block: clamp(2.6rem, 6vw, 4.75rem); }
@@ -192,7 +191,7 @@ h1, h2, h3, p { margin-top: 0; }
   gap: 1.5rem 2rem;
 }
 
-.work-item { border-top: 1px solid var(--teal); padding-top: 1.1rem; }
+.work-item { border-top: 1px solid var(--sage); padding-top: 1.1rem; }
 .work-item h3 { margin-bottom: 0.55rem; font-size: 1.43rem; }
 .work-item p, .prose p, .prose li { color: var(--muted); }
 .work-item p { margin-bottom: 0; }
@@ -206,9 +205,9 @@ h1, h2, h3, p { margin-top: 0; }
 .prose p { margin-bottom: 1rem; }
 .prose ul { padding-left: 1.35rem; }
 .prose li + li { margin-top: 0.65rem; }
-.prose a { color: var(--navy); font-weight: 600; overflow-wrap: anywhere; }
+.prose a { color: var(--ink); font-weight: 600; overflow-wrap: anywhere; }
 
-.site-footer { border-top: 1px solid var(--teal); background: var(--footer); color: var(--navy); }
+.site-footer { border-top: 1px solid var(--sage); background: var(--cream); color: var(--ink); }
 
 @media (max-width: 52rem) {
   .hero-inner { grid-template-columns: 1fr; min-height: auto; }
