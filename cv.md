@@ -5,6 +5,10 @@ permalink: /cv/
 description: Education, research experience, awards, patents, publications and service.
 ---
 
+<div class="print-only cv-print-name">Yun-Ti Chen, PhD</div>
+
+<p class="cv-actions"><a class="button" href="{{ '/assets/Yun-Ti_Chen_CV.pdf' | relative_url }}" download>Download CV (PDF)</a></p>
+
 **Contact:** [ychen168@mit.edu](mailto:ychen168@mit.edu) · [LinkedIn](https://www.linkedin.com/in/yun-ti-chen-704189107/) · [Google Scholar](https://scholar.google.com/citations?user=outBetkAAAAJ&hl=en)
 
 ## Research interests
