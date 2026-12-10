@@ -63,6 +63,7 @@ I use interpretable AI and machine learning to advance drug discovery for real-w
 
 - **Chen, Y.T.#**, et al. Computational optimization and yeast display–based engineering of malaria antibodies. *In preparation* (2026).
 - **Chen, Y.T.#**, et al. Co-targeting metabolic neighbours constrains bacterial adaptive evolution. *In preparation* (2026).
+- **Chen, Y.T.**, Yang, H.J., Yang, J.M. [A structure-based knowledge identification framework maps potential off-target proteins of SGLT2 inhibitors](https://doi.org/10.1021/acsomega.6c06424). *ACS Omega* (2026).
 - **Chen, Y.T.#**, Li, J.#, Chang, J.N.#, Luo, Y.C., Yu, W., Chen, L.C., Yang, J.M.* [Transcriptomic analysis of World Trade Center particulate matter-induced pulmonary inflammation and drug treatments](https://doi.org/10.1016/j.envint.2023.108027). *Environment International* 177, 108027 (2023).
 - **Chen, Y.T.#**, Chang, Y.H.#, Pathak, N.#, et al., Yang, J.M.* Methotrexate inhibition of SARS-CoV-2 entry, infection and inflammation revealed by bioinformatics approach and a hamster model. *Frontiers in Immunology* 13, 7590 (2022).
 - Huang, H.C.†, **Chen, Y.T.†**, Lin, H.H., Li, Z.Q., Yang, J.M.*, Tzou, S.C. Inhibition of IRAK1 is an effective therapy for autoimmune disease. *International Journal of Molecular Sciences* 23, 14958 (2022).
