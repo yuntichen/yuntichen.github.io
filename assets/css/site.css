@@ -185,7 +185,7 @@ h1, h2, h3, p { margin-top: 0; }
 }
 
 .home-summary, .article { padding-block: clamp(2.6rem, 6vw, 4.75rem); }
-.home-summary h2, .prose h2 { margin-bottom: 1.2rem; font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+.home-summary h2, .affiliations h2, .prose h2 { margin-bottom: 1.2rem; font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
 
 .work-grid {
   display: grid;
@@ -197,6 +197,42 @@ h1, h2, h3, p { margin-top: 0; }
 .work-item h3 { margin-bottom: 0.55rem; font-size: 1.43rem; }
 .work-item p, .prose p, .prose li { color: var(--muted); }
 .work-item p { margin-bottom: 0; }
+
+.affiliations { padding-bottom: clamp(2.6rem, 6vw, 4.75rem); }
+
+.affiliation-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.affiliation-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  height: 100%;
+  padding: 1.15rem;
+  border: 1px solid var(--sage);
+  border-radius: 0.65rem;
+  background: var(--paper);
+  text-decoration: none;
+}
+
+.affiliation-card:hover, .affiliation-card:focus-visible { background: var(--cream); }
+.affiliation-card:hover .affiliation-name, .affiliation-card:focus-visible .affiliation-name { text-decoration: underline; }
+.affiliation-name { font-weight: 700; line-height: 1.3; }
+.affiliation-role { color: var(--muted); font-size: 0.9rem; }
+
+.affiliation-mark {
+  width: 100%;
+  height: 2.6rem;
+  margin-top: 0.4rem;
+  object-fit: contain;
+  object-position: left center;
+}
 
 .topic-header { padding-block: clamp(2.8rem, 6vw, 5rem); }
 .topic-header .home-link { display: inline-flex; align-items: center; min-height: 2.75rem; margin-bottom: 0.7rem; }
@@ -215,6 +251,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-inner { grid-template-columns: 1fr; min-height: auto; }
   .hero-copy { max-width: 33rem; }
   .bubble { min-height: clamp(12rem, 48vw, 16rem); }
+  .affiliation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 43rem) {
@@ -230,6 +267,7 @@ h1, h2, h3, p { margin-top: 0; }
   .wordmark { font-size: 1.1rem; }
   .site-nav a { font-size: 0.88rem; }
   .bubble-links { width: 87%; }
+  .affiliation-grid { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
