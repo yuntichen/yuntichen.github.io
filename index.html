@@ -1,0 +1,41 @@
+---
+layout: default
+---
+<section class="hero" aria-labelledby="page-title">
+  <div class="shell hero-inner">
+    <div class="hero-copy">
+      <p class="hero-name">Yun-Ti Chen, PhD</p>
+      <h1 id="page-title">AI <span>×</span> Health <span>×</span> Nonprofit</h1>
+      <p class="hero-intro">I apply machine learning to drug discovery and lead nonprofit projects that help people access technology and connect with their communities.</p>
+    </div>
+
+    <nav class="bubble" aria-label="Explore AI, Health, and Nonprofit">
+      <div class="bubble-links">
+        {% for item in site.navigation %}
+        <a class="bubble-link" href="{{ item.url | relative_url }}">
+          <span class="bubble-dot" aria-hidden="true"></span>
+          <span>{{ item.label }}</span>
+        </a>
+        {% endfor %}
+      </div>
+    </nav>
+  </div>
+</section>
+
+<section class="shell home-summary" aria-labelledby="work-heading">
+  <h2 id="work-heading">What I work on</h2>
+  <div class="work-grid">
+    <div class="work-item">
+      <h3><a href="{{ '/ai/' | relative_url }}">Machine learning for discovery</a></h3>
+      <p>Computational biology and interpretable models, from kinase inhibitor research to antibody optimization.</p>
+    </div>
+    <div class="work-item">
+      <h3><a href="{{ '/health/' | relative_url }}">Therapeutics research</a></h3>
+      <p>Malaria antibody research at the Ragon Institute and doctoral work in drug repurposing.</p>
+    </div>
+    <div class="work-item">
+      <h3><a href="{{ '/nonprofit/' | relative_url }}">Technology for nonprofits</a></h3>
+      <p>Grant project management and website development with Tzu Chi, plus IT leadership at BTBA.</p>
+    </div>
+  </div>
+</section>

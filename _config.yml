@@ -1,0 +1,19 @@
+title: Yun-Ti Chen
+description: AI for drug discovery, health research, and nonprofit leadership.
+url: https://yuntichen.github.io
+baseurl: ""
+markdown: kramdown
+kramdown:
+  input: Kramdown
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+
+navigation:
+  - label: AI
+    url: /ai/
+  - label: Health
+    url: /health/
+  - label: Nonprofit
+    url: /nonprofit/
