@@ -1,0 +1,20 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+description: This page could not be found.
+---
+<section class="not-found" aria-labelledby="page-title">
+  <div class="shell not-found-inner">
+    <div class="not-found-dots" aria-hidden="true">
+      <span class="bubble-dot"></span><span class="bubble-dot"></span><span class="bubble-dot"></span>
+    </div>
+    <p class="hero-name">Error 404</p>
+    <h1 id="page-title">No binding site found</h1>
+    <p>I screened every page on this site, and this one didn't make the cut. It may have moved, or the link may have a typo.</p>
+    <p class="not-found-links">Try a stronger candidate:
+      {% for item in site.navigation %}<a href="{{ item.url | relative_url }}">{{ item.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+      · <a href="{{ '/' | relative_url }}">Home</a>
+    </p>
+  </div>
+</section>

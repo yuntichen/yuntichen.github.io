@@ -40,6 +40,23 @@ layout: default
   </div>
 </section>
 
+<section class="shell journey" aria-labelledby="journey-heading">
+  <h2 id="journey-heading">My path so far</h2>
+  <ol class="timeline">
+    {% for step in site.data.timeline %}
+    <li class="timeline-step">
+      <span class="timeline-marker" aria-hidden="true"></span>
+      <div class="timeline-card">
+        {% if step.year %}<p class="timeline-year">{{ step.year }}</p>{% endif %}
+        <h3>{{ step.title }}</h3>
+        <p class="timeline-place">{{ step.place }}</p>
+        {% if step.text %}<p>{{ step.text }}</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
 <section class="shell affiliations" aria-labelledby="affiliations-heading">
   <h2 id="affiliations-heading">Research and nonprofit affiliations</h2>
   <ul class="affiliation-grid">
