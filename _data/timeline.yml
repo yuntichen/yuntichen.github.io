@@ -1,20 +1,20 @@
 # Career timeline shown on the homepage, oldest first.
 # "text" is optional. Add a year (for example "2019–2021") to any entry and it appears above the title.
-- year:
+- year: "2023–2024"
+  track: Research
+  title: Visiting scholar
+  place: Harvard University, Chemistry and Chemical Biology
+- year: "2024"
   track: Research
   title: PhD in Bioinformatics and Systems Biology
   place: National Yang Ming Chiao Tung University, Taiwan
   text: Studied how protein flexibility and drug-regulated networks can inform drug repurposing.
-- year:
-  track: Research
-  title: Visiting scholar
-  place: Harvard University, Chemistry and Chemical Biology
-- year:
+- year: "2024–present"
   track: Research
   title: Postdoctoral Research Fellow
   place: Ragon Institute of MGH, MIT, and Harvard
   text: Leading the computational biology effort in malaria antibody optimization.
-- year: "2025"
+- year: "2025–present"
   track: Research
   title: MIT–Novo Nordisk AI Postdoctoral Fellow
   place: Massachusetts Institute of Technology

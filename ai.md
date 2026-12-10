@@ -23,6 +23,11 @@ I was awarded the **MIT–Novo Nordisk Artificial Intelligence Postdoctoral Fell
 
 Early in the COVID-19 pandemic, our team asked whether existing drugs could provide starting points for further study. One challenge was that the target protein can take different shapes. We wanted to account for that flexibility when deciding which compounds to test. [ACS Nano study](https://pubs.acs.org/doi/10.1021/acsnano.0c07383)
 
+<figure class="figure">
+  <img src="{{ '/assets/images/acs-nano-visual-abstract.jpg' | relative_url }}" alt="Six protease pharmacophore clusters, PPC1 to PPC6, drawn over the active site of SARS-CoV-2 3CL protease and built from 42 protein–ligand complex structures. Each cluster outlines a different pocket shape across subsites S1, S1′, S2, S3 and S4." width="1044" height="464" loading="lazy">
+  <figcaption>Visual abstract: 42 SARS-CoV-2 3CL protease structures grouped into six pharmacophore clusters (PPC1–PPC6), each capturing a different active-site shape. From Pathak, Chen, et al., <em>ACS Nano</em> 15, 857 (2021). © American Chemical Society.</figcaption>
+</figure>
+
 **My role.** I contributed to the computational modeling and analysis, helped interpret the results, and worked with co-authors on the figures and manuscript. Our team used structural modeling and clustering to compare different shapes of the target protein and prioritize candidates for experimental testing. [Author contributions and study methods](https://pubs.acs.org/doi/10.1021/acsnano.0c07383)
 
 **What the team found.** The computational screen narrowed more than 2,000 existing drugs to seven candidates for laboratory testing. Several showed activity in lab assays, providing leads for further research. What I take from this project is the value of designing computational work around the next decision: our predictions helped the experimental team decide what to test. [Published results](https://pubs.acs.org/doi/10.1021/acsnano.0c07383)
