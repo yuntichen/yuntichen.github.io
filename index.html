@@ -4,14 +4,17 @@ layout: default
 <section class="hero" aria-labelledby="page-title">
   <div class="shell hero-inner">
     <div class="hero-copy">
-      <p class="hero-name">Yun-Ti Chen, PhD</p>
+      <div class="hero-person">
+        <img class="headshot" src="{{ '/assets/images/yun-ti-chen.jpg' | relative_url }}" alt="Portrait of Yun-Ti Chen" width="480" height="480">
+        <p class="hero-name">Yun-Ti Chen, PhD</p>
+      </div>
       <h1 id="page-title">AI <span>×</span> Health <span>×</span> Nonprofit</h1>
       <p class="hero-intro">I apply machine learning to small-molecule and antibody drug discovery. I also lead nonprofit projects that help people access technology and connect with their communities.</p>
     </div>
 
     <nav class="bubble" aria-label="Explore AI, Health, and Nonprofit">
       <div class="bubble-links">
-        {% for item in site.navigation %}
+        {% for item in site.navigation limit: 3 %}
         <a class="bubble-link" href="{{ item.url | relative_url }}">
           <span class="bubble-dot" aria-hidden="true"></span>
           <span>{{ item.label }}</span>

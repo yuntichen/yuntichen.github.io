@@ -39,6 +39,7 @@ I earned my PhD in Bioinformatics and Systems Biology at National Yang Ming Chia
 
 ## Selected publications
 
+- [A structure-based knowledge identification framework maps potential off-target proteins of SGLT2 inhibitors](https://doi.org/10.1021/acsomega.6c06424) · *ACS Omega*, 2026
 - [Transcriptomic analysis of World Trade Center particulate matter-induced pulmonary inflammation and drug treatments](https://doi.org/10.1016/j.envint.2023.108027) · *Environment International*, 2023
 - [Discovery of moiety preference in protein kinase families using random forest models](https://doi.org/10.1186/s12859-022-04663-5) · *BMC Bioinformatics*, 2022
 - [Pharmacophore anchor models of ATAT1 for inhibitor discovery and lead optimization](https://doi.org/10.1016/j.compbiolchem.2021.107513) · *Computational Biology and Chemistry*, 2021

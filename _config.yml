@@ -17,3 +17,5 @@ navigation:
     url: /health/
   - label: Nonprofit
     url: /nonprofit/
+  - label: CV
+    url: /cv/
