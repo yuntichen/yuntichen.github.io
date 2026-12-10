@@ -11,7 +11,7 @@ layout: default
 
     <nav class="bubble" aria-label="Explore AI, Health, and Nonprofit">
       <div class="bubble-links">
-        {% for item in site.navigation %}
+        {% for item in site.navigation limit: 3 %}
         <a class="bubble-link" href="{{ item.url | relative_url }}">
           <span class="bubble-dot" aria-hidden="true"></span>
           <span>{{ item.label }}</span>
